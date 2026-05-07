@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Pitch Line Support — Get help, find answers to common questions, and contact our support team." />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Support & Contact — Pitch Line" />
+  <meta property="og:description" content="Get help with Pitch Line. Browse FAQs or contact our support team directly." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#07080d" />
+  <title>Support &amp; Contact — Pitch Line</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">⚽</div>
+        <span class="nav-logo-text">Pitch<span>Line</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="terms.html">Terms</a></li>
+        <li><a href="delete-account.html">Account</a></li>
+        <li><a href="support.html" class="active">Support</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-badge">💬 Help Centre</div>
+    <h1>Support &amp; <span class="highlight">Contact</span></h1>
+    <p class="hero-sub">
+      Have a question or running into an issue? Browse our FAQ below or reach out
+      directly — we typically respond within 24–48 hours.
+    </p>
+  </section>
+
+  <main class="container">
+
+    <!-- Contact Cards -->
+    <div class="card-grid" style="margin-bottom: 3rem;">
+      <div class="contact-card">
+        <div class="contact-icon">✉</div>
+        <h3>Email Support</h3>
+        <p>For account issues, bug reports, and general questions.</p>
+        <a href="mailto:support@pitchline.app" class="btn btn-primary">support@pitchline.app</a>
+      </div>
+      <div class="contact-card" style="border-color: var(--border);">
+        <div class="contact-icon" style="border-color: var(--border); background: var(--bg-secondary);">🗑</div>
+        <h3>Delete Account</h3>
+        <p>Request permanent deletion of your account and all associated data.</p>
+        <a href="delete-account.html" class="btn btn-ghost">View Instructions</a>
+      </div>
+    </div>
+
+    <div class="notice info">
+      <span class="notice-icon">⏱</span>
+      <div class="notice-body">
+        <strong>Response Times</strong>
+        We aim to respond to all support requests within <strong>24–48 hours</strong> on business days.
+        For urgent issues, please include "URGENT" in your email subject line.
+      </div>
+    </div>
+
+    <!-- FAQ -->
+    <section class="section" id="faq" style="margin-top: 2.5rem;">
+      <div class="section-header">
+        <span class="section-num">FAQ</span>
+        <h2>Frequently Asked Questions</h2>
+      </div>
+
+      <!-- General -->
+      <h3 style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent); margin-bottom: 1rem;">General</h3>
+
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          What is Pitch Line?
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Pitch Line is a football match simulation and prediction game for sports fans.
+            Using real-world statistics and advanced algorithms, you can simulate matches,
+            make predictions, and test your football knowledge — all for entertainment purposes.
+            It is not a gambling app and does not involve real money in any way.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          Is Pitch Line a gambling or betting app?
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            No. Pitch Line is strictly a football simulation and entertainment app.
+            It does not accept real-money wagers, does not offer cash prizes or monetary
+            rewards of any kind, and is not connected to any sports-wagering market.
+            All in-app currency and rewards exist solely within the game's entertainment context
+            and have no real-world monetary value.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          Is Pitch Line free to use?
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Yes, Pitch Line is free to download and play. A free tier is available with core
+            simulation features supported by ads. An optional premium subscription removes ads
+            and unlocks advanced features such as detailed statistics and enhanced simulation modes.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          What platforms is Pitch Line available on?
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Pitch Line is available on both <strong>Android</strong> (Google Play Store) and
+            <strong>iOS</strong> (Apple App Store). A stable internet connection is recommended
+            for the best experience.
+          </div>
+        </div>
+      </div>
+
+      <!-- Account -->
+      <h3 style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent); margin: 2rem 0 1rem;">Account</h3>
+
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          Do I need an account to use the app?
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            No, account creation is optional. You can use core simulation features as a guest.
+            However, creating an account lets you save your progress, access leaderboards,
+            and sync your data across devices.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          How do I reset my password?
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            On the login screen, tap <strong>"Forgot Password?"</strong> and enter the email
+            address associated with your account. You will receive a password reset link within
+            a few minutes. Check your spam folder if the email does not arrive. If you still
+            have issues, contact us at <a href="mailto:support@pitchline.app">support@pitchline.app</a>.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          How do I delete my account?
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            You can request account deletion from within the app via
+            <strong>Settings → Account → Delete Account</strong>, or by emailing
+            <a href="mailto:support@pitchline.app">support@pitchline.app</a> with
+            the subject "Account Deletion Request". For full details, see our
+            <a href="delete-account.html">Account Deletion page</a>.
+            All personal data will be removed within 30 days.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          Can I transfer my account to a new device?
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Yes. Simply log into your existing account on your new device and your
+            progress will sync automatically. Guest progress cannot be transferred between devices.
+          </div>
+        </div>
+      </div>
+
+      <!-- Subscriptions -->
+      <h3 style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent); margin: 2rem 0 1rem;">Subscriptions</h3>
+
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          How do I cancel my subscription?
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Subscriptions are managed by the App Store or Google Play — not directly by Pitch Line.
+            <br /><br />
+            <strong>Android:</strong> Google Play Store → Profile → Payments &amp; subscriptions → Subscriptions → Pitch Line → Cancel.<br />
+            <strong>iOS:</strong> Settings → [Your Name] → Subscriptions → Pitch Line → Cancel Subscription.<br /><br />
+            Cancel at least 24 hours before your renewal date to avoid being charged for the next period.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          Can I get a refund for my subscription?
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Refunds are handled by Apple App Store or Google Play Store according to their
+            respective refund policies. Pitch Line cannot process subscription refunds directly.
+            Please contact Apple Support or Google Play Support to request a refund.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          My premium subscription is not activating. What do I do?
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Try the following steps:<br />
+            1. Force-close and reopen the app.<br />
+            2. Go to <strong>Settings → Account → Restore Purchases</strong>.<br />
+            3. Ensure you are signed in with the same account used to purchase the subscription.<br />
+            4. Check your internet connection and try again.<br /><br />
+            If the issue persists, email <a href="mailto:support@pitchline.app">support@pitchline.app</a>
+            with your order ID and we will investigate.
+          </div>
+        </div>
+      </div>
+
+      <!-- Technical -->
+      <h3 style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent); margin: 2rem 0 1rem;">Technical</h3>
+
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          The app is crashing. What should I do?
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Please try the following:<br />
+            1. Force-quit the app and reopen it.<br />
+            2. Restart your device.<br />
+            3. Check for an app update in the App Store / Google Play.<br />
+            4. Free up storage space on your device.<br /><br />
+            If crashes continue, please email <a href="mailto:support@pitchline.app">support@pitchline.app</a>
+            with your device model, OS version, and a description of what you were doing when the crash occurred.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          How do I report a bug?
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Email <a href="mailto:support@pitchline.app">support@pitchline.app</a> with:
+            <ul style="margin-top: 0.5rem;">
+              <li>Subject: "Bug Report — [brief description]"</li>
+              <li>Your device model and OS version</li>
+              <li>App version (found in Settings → About)</li>
+              <li>Steps to reproduce the bug</li>
+              <li>Screenshots or screen recording if possible</li>
+            </ul>
+            We appreciate every bug report — it helps us improve the app for everyone.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          How do I opt out of personalised ads?
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            You can opt out of personalised ads in your device settings:<br /><br />
+            <strong>Android:</strong> Settings → Google → Ads → "Opt out of Ads Personalisation".<br />
+            <strong>iOS:</strong> Settings → Privacy &amp; Security → Apple Advertising → turn off "Personalised Ads".<br /><br />
+            Alternatively, upgrading to a premium subscription removes all ads entirely.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          Where can I submit feature suggestions?
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            We love hearing from our community! Send your feature suggestions to
+            <a href="mailto:support@pitchline.app">support@pitchline.app</a> with the subject
+            "Feature Suggestion". We read every submission and consider community feedback
+            when planning future updates.
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Still need help -->
+    <section class="section" id="contact-form">
+      <div class="section-header">
+        <span class="section-num">✉</span>
+        <h2>Still Need Help?</h2>
+      </div>
+      <p>If you couldn't find the answer above, get in touch and we'll be happy to help.</p>
+
+      <div class="contact-card">
+        <div class="contact-icon">💬</div>
+        <h3>Contact Support</h3>
+        <p>
+          Email us at the address below. Please include your <strong>device model</strong>,
+          <strong>OS version</strong>, and a <strong>clear description</strong> of your issue
+          to help us assist you faster.
+        </p>
+        <a href="mailto:support@pitchline.app" class="btn btn-primary">support@pitchline.app</a>
+        <p style="margin-top: 1.25rem; font-size: 0.82rem; color: var(--text-muted);">
+          Average response time: 24–48 hours on business days
+        </p>
+      </div>
+
+      <div class="card-grid" style="margin-top: 1.5rem;">
+        <div class="card">
+          <h3>🐛 Bug Reports</h3>
+          <p>Subject: "Bug Report — [description]"<br />Include device info &amp; steps to reproduce.</p>
+        </div>
+        <div class="card">
+          <h3>💳 Billing Issues</h3>
+          <p>Subject: "Billing — [description]"<br />Include your order ID or transaction date.</p>
+        </div>
+        <div class="card">
+          <h3>🔒 Privacy Requests</h3>
+          <p>Subject: "Privacy Request — [type]"<br />For data access, correction, or deletion.</p>
+        </div>
+        <div class="card">
+          <h3>💡 Feature Ideas</h3>
+          <p>Subject: "Feature Suggestion"<br />We read and consider all suggestions.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <a href="index.html" class="footer-logo">
+        <div class="footer-logo-icon">⚽</div>
+        <span class="footer-logo-text">PitchLine</span>
+      </a>
+      <ul class="footer-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms of Service</a></li>
+        <li><a href="delete-account.html">Delete Account</a></li>
+        <li><a href="support.html">Support</a></li>
+      </ul>
+      <p class="footer-copy">
+        &copy; 2025 Pitch Line. All rights reserved. Football simulation &amp; prediction — entertainment only.<br />
+        <a href="mailto:support@pitchline.app">support@pitchline.app</a>
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    function toggleFaq(el) {
+      const item = el.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    }
+  </script>
+
+</body>
+</html>
